@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "5.2.2",
-  "nowosci": "Aktualizacja pobiera się teraz w aplikacji i od razu otwiera instalację, bez przeglądarki.",
+  "versionCode": 20,
+  "versionName": "5.3",
+  "nowosci": "Karty Waldemora mają teraz prawdziwe obrazki! Zbieraj 12 kart Koła, ich złote wersje, 5 unikatów i karty za hasło z live.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
