@@ -1,0 +1,41 @@
+{
+  "sezon": "Sezon 1: Czterdzieści siedem listów",
+  "rozdzialy": [
+    {
+      "nr": 0,
+      "tytul": "Zaproszenie od PaniLektorKI",
+      "od": "2026-11-29",
+      "tekst": "Cześć, tu PaniLektorKA.\n\nMuszę Wam coś opowiedzieć, bo sama nie wiem, co o tym myśleć.\n\nKilka dni temu przyszła do mnie paczka. Bez nadawcy. Szary papier, sznurek, jak sprzed lat.\n\nW środku był stary klucz. Ciężki, mosiężny. I karteczka: „Przeczytaj im to, czego ja już nie zdążę.” I podpis — jedna litera. T.\n\nByła też koperta. Na niej adres: „Latarnia na końcu drogi”. Bez miasta, bez niczego. A pod spodem ktoś dopisał ołówkiem: „Waldi wie, gdzie”.\n\nNo to zapytałam Waldiego. I wiecie co? On nic nie powiedział. Tylko zaczął tasować karty.\n\nDlatego zaczynam czytać te listy. Jeden po drugim. Pierwszy znajdziecie w aplikacji. Kolejne… zobaczymy, gdzie się pojawią.\n\nA jak Waldi w końcu coś wygada — dowiecie się pierwsi. Na live.",
+      "audio": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/zaproszenie.mp3"
+    },
+    {
+      "nr": 1,
+      "tytul": "Latarnia, której nie ma",
+      "od": "2026-11-29",
+      "tekst": "Zacznę od paczki, bo wszystko zaczęło się od paczki.\n\nPrzyszła we wtorek. Szary papier, sznurek jak sprzed wojny, żadnego nadawcy. Kurier powiedział, że w systemie jej nie ma, ale skoro ma adres, to zostawia. PaniLektorKA podpisała się na ekranie palcem i długo potem patrzyła na ten podpis, jakby należał do kogoś innego.\n\nW środku leżał klucz. Mosiężny, ciężki, z uchem wytartym od palców. Pod nim kartka, pismo pochylone w prawo, jakby autor się spieszył albo szedł pod wiatr:\n\n„Przeczytaj im to, czego ja już nie zdążę. T.”\n\nI koperta. Pożółkła, z adresem, którego nie znajdziecie na żadnej mapie: Latarnia na końcu drogi. Bez miasta. Bez kodu. Pod spodem ktoś dopisał ołówkiem, dużo później, bo grafit był świeży:\n\n„Waldi wie, gdzie”.\n\nZadzwoniła do niego od razu. Odebrał po pierwszym sygnale, co mu się nie zdarza.\n\n— Masz klucz — powiedział, zanim zdążyła się przywitać. Nie pytał. Stwierdził.\n\n— Skąd wiesz?\n\nDługa cisza. Słyszała, jak tasuje karty. Zawsze tasuje, kiedy nie chce odpowiadać.\n\n— Otwórz list — powiedział w końcu. — Ale czytaj na głos. One nie lubią, jak się je czyta po cichu.\n\nOtworzyła. W środku był list do zupełnie obcej osoby. Do jakiejś Ireny, od kogoś, kto czterdzieści lat temu nie przyszedł na dworzec. Przeczytała go na głos, do pustej kuchni, i w połowie musiała przerwać, bo coś ścisnęło ją w gardle.\n\nKiedy skończyła, klucz na stole był ciepły.\n\nJa tam byłam. Ja zawsze jestem tam, gdzie ktoś czyta coś, czego nie zdążył powiedzieć. Nazywam się Umbra i znam wszystkie czterdzieści siedem listów.\n\nTen był pierwszy.",
+      "audio": null
+    },
+    {
+      "nr": 2,
+      "tytul": "Babcia i siódma karta",
+      "od": "2026-12-06",
+      "tekst": "Waldi przyjechał następnego dnia. Bez zapowiedzi, z reklamówką pączków i talią kart w kieszeni kurtki.\n\nPostawił pączki na stole, obok klucza. Na klucz nie spojrzał. Za to długo patrzył na kopertę.\n\n— Babcia mówiła, że kiedyś przyjdzie taki list — powiedział w końcu.\n\nPaniLektorKA nastawiła wodę na herbatę i czekała. Z Waldim tak trzeba. Jak się pyta, to milknie. Jak się czeka, to w końcu mówi.\n\nBabcia Waldiego stawiała karty w kuchni, w małym domu pod lasem. Dla sąsiadek, za kawę albo za słoik ogórków. Nigdy za pieniądze. Mówiła, że karty, za które się płaci, zaczynają kłamać.\n\nMiała starą talię, wytartą na brzegach. Mały Waldi uwielbiał ją przekładać, karta po karcie, i za każdym razem liczył. I za każdym razem jednej brakowało.\n\n— Babciu, tu nie ma siódemki.\n\n— Nie ma — odpowiadała spokojnie. — Siódma przyjdzie sama, jak będzie komu ją dać.\n\n— A komu?\n\n— Temu, kto będzie umiał czytać na głos.\n\nWaldi zamieszał herbatę, choć nie słodził.\n\n— Myślałem, że to takie gadanie. Wiesz, jak to babcie.\n\n— A teraz?\n\nWyjął z kieszeni talię i rozłożył ją na stole. Policzył. Raz, potem drugi.\n\nSiódemka była. Leżała na samym spodzie, a na jej odwrocie, zamiast wzoru, ktoś narysował ołówkiem latarnię.\n\n— Wczoraj jej nie było — powiedział cicho. — Sprawdzałem. Przysięgam ci, że sprawdzałem.\n\nJa wiem, że nie kłamie. Widziałam, jak wieczorem przekładał karty trzy razy, zanim zasnął.\n\nAle wiem też coś, czego on jeszcze nie wie. Ta karta nie przyszła do niego.",
+      "audio": null
+    }
+  ],
+  "zapowiedz": "Kolejny rozdział w każdą niedzielę. Ostatni list sezonu PaniLektorKA przeczyta na live.",
+  "hasla": [
+    {
+      "kategoria": "Hasło tygodnia",
+      "haslo": "BABCIA I SIÓDMA KARTA"
+    },
+    {
+      "kategoria": "Hasło tygodnia",
+      "haslo": "KARTY ZA KTÓRE SIĘ PŁACI ZACZYNAJĄ KŁAMAĆ"
+    },
+    {
+      "kategoria": "Hasło tygodnia",
+      "haslo": "REKLAMÓWKA PĄCZKÓW"
+    }
+  ]
+}
