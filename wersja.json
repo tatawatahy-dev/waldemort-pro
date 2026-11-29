@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "5.2.1",
-  "nowosci": "W Ustawieniach doszło „Sprawdź aktualizacje”, a „Później” przypomina dopiero następnego dnia.",
+  "versionCode": 19,
+  "versionName": "5.2.2",
+  "nowosci": "Aktualizacja pobiera się teraz w aplikacji i od razu otwiera instalację, bez przeglądarki.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
