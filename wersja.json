@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "5.9.3",
-  "nowosci": "Nowa gra Aethelgard — Runy i Tajemnice (bramę otwiera hasło dnia z live) i ranking graczy: wpisz pseudonim i walcz o szczyt listy 🏆",
+  "versionCode": 35,
+  "versionName": "5.9.5",
+  "nowosci": "Aethelgard: mapa pokazuje teraz każdy osiągnięty poziom (także po 10.), nowy wyłącznik trzęsienia planszy i wibracji, poprawione liczenie rekordu w rankingu 🏆",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
