@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "5.9.5",
-  "nowosci": "Aethelgard: mapa pokazuje teraz każdy osiągnięty poziom (także po 10.), nowy wyłącznik trzęsienia planszy i wibracji, poprawione liczenie rekordu w rankingu 🏆",
+  "versionCode": 38,
+  "versionName": "5.9.8",
+  "nowosci": "Aethelgard: gra dopasowuje trudność do Ciebie, lód pojawia się w trakcie gry, ranking liczy sumę punktów i aktualny poziom, głośnik wycisza wszystkie dźwięki, w „O grze” można zacząć od nowa. Strzała i Grom wybuchają tylko w trójce.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
