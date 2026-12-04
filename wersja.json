@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "5.9.8",
-  "nowosci": "Aethelgard: gra dopasowuje trudność do Ciebie, lód pojawia się w trakcie gry, ranking liczy sumę punktów i aktualny poziom, głośnik wycisza wszystkie dźwięki, w „O grze” można zacząć od nowa. Strzała i Grom wybuchają tylko w trójce.",
+  "versionCode": 39,
+  "versionName": "5.9.9",
+  "nowosci": "Samsung pisze „Nieznana aplikacja zablokowana”? Ustawienia → Bezpieczeństwo i prywatność → Blokada automatyczna → wyłącz (nie konto Samsung; kod = PIN ekranu), po instalacji można włączyć z powrotem. Poza tym: licznik Latarni widzi nową wersję od razu, „Miłość” z ogonkami w Rytuale.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
