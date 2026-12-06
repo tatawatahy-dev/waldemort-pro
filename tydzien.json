@@ -53,5 +53,13 @@
     "tekst": "W świecie Waldemora magia się ukrywa,\nodkrywając karty, ją się wydobywa.\nJest i koło, co szczęście daruje,\nno chyba że się zbankrutuje 🤣",
     "autor": "Pióro Duszy",
     "od": "2026-12-06"
+  },
+  "karta_tygodnia": {
+    "id": "t2026_50",
+    "nazwa": "Nocna Lampka",
+    "znaczenie": "Ktoś po drugiej stronie nocy nie może zasnąć. Twój spokojny głos wystarczy, żeby przestał się bać.",
+    "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/karta_t2026_50.webp",
+    "od": "2026-12-07",
+    "do": "2026-12-13"
   }
 }
