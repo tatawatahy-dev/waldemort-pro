@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "5.9.11",
-  "nowosci": "Nowe: ranking TYGODNIA w Aethelgard (co poniedziałek wszyscy od zera, zwycięzcę ogłaszamy na live), karta tygodnia w Kole (do zdobycia tylko kilka dni), kącik „Z Kręgu” na Progu, czat Lektomaniaków w Kręgu, przycisk Rankingu zawsze pod ręką. Samsung blokuje instalację? Ustawienia → Bezpieczeństwo i prywatność → Blokada automatyczna → wyłącz (kod = PIN ekranu).",
+  "versionCode": 42,
+  "versionName": "5.9.12",
+  "nowosci": "Nowe: BITWA LATARNI w Grach Waldemora — gra we dwoje jak statki. Załóż bitwę, podaj kod komuś z Kręgu (np. na czacie Lektomaniaków) i strzelajcie na zmianę, kiedy macie czas. Samsung blokuje instalację? Ustawienia → Bezpieczeństwo i prywatność → Blokada automatyczna → wyłącz (kod = PIN ekranu).",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
