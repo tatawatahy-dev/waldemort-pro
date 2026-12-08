@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "5.10",
-  "nowosci": "Nowy wygląd NOCNE JEZIORO: spokojny granat ze złotem, ilustracje na ekranach i nowa ikona z latarnią. Bitwa Latarni ma teraz ciche dźwięki (wyłączysz je w Ustawieniach → Dźwięk). Wolisz dawny złoty wygląd? Ustawienia → Motyw kolorystyczny → Złoty. Samsung blokuje instalację? Ustawienia → Bezpieczeństwo i prywatność → Blokada automatyczna → wyłącz (kod = PIN ekranu).",
+  "versionCode": 44,
+  "versionName": "5.10.1",
+  "nowosci": "BITWA Z WALDEMOREM: nie masz z kim zagrać? Waldemor zagra z Tobą od razu, bez internetu. Nowy ranking tygodnia POGROMCY WALDEMORA — kto najwięcej razy go pokona, tego PaniLektorKA ogłosi w niedzielę na live. W Haśle Waldemora bankrut wypada rzadziej, a koło jest czytelniejsze. Nowe statystyki: Twoje hasła i wynik z Waldemorem. Hasło dnia otwiera Aethelgard aż do 6:00 rano. Wszyscy dostają wygląd Nocne Jezioro (dawny złoty: Ustawienia → Motyw → Złoty). Samsung blokuje instalację? Ustawienia → Bezpieczeństwo i prywatność → Blokada automatyczna → wyłącz.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
