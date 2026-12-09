@@ -62,5 +62,43 @@
     "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/karta_t2026_50.webp",
     "od": "2026-12-07",
     "do": "2026-12-13"
-  }
+  },
+  "pamiatki": [
+    {
+      "id": "p_zakladka",
+      "nazwa": "Zakładka Lektorki",
+      "znaczenie": "Ktoś zaznaczył stronę, na której przerwał. Wrócisz tam i będzie na Ciebie czekać.",
+      "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/pamiatka_zakladka.webp"
+    },
+    {
+      "id": "p_zegar",
+      "nazwa": "Zegar Przedłużki",
+      "znaczenie": "Kupiony czas jest najcenniejszy, bo ktoś chciał go spędzić razem.",
+      "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/pamiatka_zegar.webp"
+    },
+    {
+      "id": "p_bilet",
+      "nazwa": "Bilet do Kręgu",
+      "znaczenie": "Wejściówka, której nikt nie sprawdza. Jesteś swój.",
+      "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/pamiatka_bilet.webp"
+    },
+    {
+      "id": "p_autograf",
+      "nazwa": "Autograf Waldemora",
+      "znaczenie": "Waldemor rzadko się podpisuje. Pod Twoim imieniem zrobił wyjątek.",
+      "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/pamiatka_autograf.webp"
+    },
+    {
+      "id": "p_pocztowka",
+      "nazwa": "Pocztówka z Live",
+      "znaczenie": "Byłeś tam, kiedy działo się coś ważnego. Ta kartka to pamięta.",
+      "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/pamiatka_pocztowka.webp"
+    },
+    {
+      "id": "p_sluchawki",
+      "nazwa": "Słuchawki Nocnego Słuchacza",
+      "znaczenie": "Dla tych, którzy słuchają do końca, nawet gdy oczy już się kleją.",
+      "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/pamiatka_sluchawki.webp"
+    }
+  ]
 }
