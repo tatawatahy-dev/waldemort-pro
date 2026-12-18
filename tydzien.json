@@ -71,12 +71,12 @@
     "od": "2026-12-06"
   },
   "karta_tygodnia": {
-    "id": "t2026_51",
-    "nazwa": "Drogowskaz bez Napisu",
-    "znaczenie": "Stoisz na rozstaju i czekasz na znak. Skręć tam, gdzie ktoś zostawił dla Ciebie światło.",
-    "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/karta_t2026_51.webp",
-    "od": "2026-12-14",
-    "do": "2026-12-20"
+    "id": "t2026_52",
+    "nazwa": "Niewysłany List",
+    "znaczenie": "Nosisz w sobie słowa, które czekają na adresata. W te święta wystarczy jedno zdanie, żeby doszły.",
+    "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/karta_t2026_52.webp",
+    "od": "2026-12-21",
+    "do": "2026-12-27"
   },
   "pamiatki": [
     {
@@ -115,5 +115,12 @@
       "znaczenie": "Dla tych, którzy słuchają do końca, nawet gdy oczy już się kleją.",
       "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/pamiatka_sluchawki.webp"
     }
-  ]
+  ],
+  "film": {
+    "tytul": "Dom Lektomaniaka",
+    "opis": "Zajrzyj do domu z live: bar, tarcza do rzutek i cała reszta.",
+    "url": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/dom_lektomaniaka.mp4",
+    "od": "2026-12-18",
+    "do": "2027-03-31"
+  }
 }
