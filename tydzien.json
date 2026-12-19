@@ -122,5 +122,11 @@
     "url": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/dom_lektomaniaka.mp4",
     "od": "2026-12-18",
     "do": "2027-03-31"
+  },
+  "radio": {
+    "tytul": "Świąteczne z piwnicy",
+    "url": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/radio_swieta_2026.mp3",
+    "od": "2026-12-20",
+    "do": "2027-01-06"
   }
 }
