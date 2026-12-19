@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "5.12",
-  "nowosci": "RZUTKI: tarcza z baru Domu Lektomaniaka w Grach Waldemora. Przytrzymaj palec, złap moment, kiedy ręka przestanie drżeć, i puść. Na Progu film „Dom Lektomaniaka” z live. Samsung blokuje instalację? Ustawienia → Bezpieczeństwo i prywatność → Blokada automatyczna → wyłącz.",
+  "versionCode": 52,
+  "versionName": "5.13",
+  "nowosci": "Hasło Waldemora: całe hasło zatwierdzisz teraz Enterem na klawiaturze albo przyciskiem Odgadnij. Poprawione pobieranie aktualizacji: gdy stoi na 0%, apka po chwili sama podpowie pobranie przez przeglądarkę. Drobne usprawnienia w środku.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }

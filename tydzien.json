@@ -124,9 +124,17 @@
     "do": "2027-03-31"
   },
   "radio": {
-    "tytul": "Świąteczne z piwnicy",
-    "url": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/radio_swieta_2026.mp3",
-    "od": "2026-12-19",
-    "do": "2027-01-06"
+    "utwory": [
+      {
+        "tytul": "Świąteczne z piwnicy",
+        "url": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/radio_swieta_2026.mp3",
+        "od": "2026-12-19",
+        "do": "2027-01-06"
+      },
+      {
+        "tytul": "Piątkowa kawa z PaniLektorKĄ (18.12)",
+        "url": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/audycja_2026_12_18_piatkowa_kawa.mp3"
+      }
+    ]
   }
 }
