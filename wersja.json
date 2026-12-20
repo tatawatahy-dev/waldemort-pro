@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "5.13.1",
-  "nowosci": "Twój pokój: zbliżenie na okno i kominek pokazuje teraz tę porę roku, którą wybierzesz, a nie zawsze zimę. Pokój powiększysz dwoma palcami, na tablecie wypełnia całą szerokość, a przycisk Pełny ekran daje kominek i radio na cały ekran (w pokoju działa też obrót poziomy). Zegar na kominku pokazuje prawdziwą godzinę, a półki z książkami otwierają Księgę Latarni. Na święta w pokoju zapalają się lampki na belce i nad oknem (przycisk w pokoju je wyłącza), a świece na kominku migoczą.",
+  "versionCode": 54,
+  "versionName": "5.13.2",
+  "nowosci": "Tablet: apka w poziomie wypełnia cały ekran, a w pokoju widać cały obraz. Ogień trzaska bez przerwy co minutę. W pokoju jest suwak głośności ognia, żeby nie zagłuszał muzyki ani audycji (pod muzyką z radia ogień sam się ścisza). Powiększanie dwoma palcami przybliża miejsce, które ściskasz. Na święta w pokoju zapalają się lampki, a świece na kominku migoczą. Zbliżenie na okno i kominek pokazuje wybraną porę roku, nie zawsze zimę.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
