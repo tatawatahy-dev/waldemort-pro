@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "5.13.2",
-  "nowosci": "Tablet: apka w poziomie wypełnia cały ekran, a w pokoju widać cały obraz. Ogień trzaska bez przerwy co minutę. W pokoju jest suwak głośności ognia, żeby nie zagłuszał muzyki ani audycji (pod muzyką z radia ogień sam się ścisza). Powiększanie dwoma palcami przybliża miejsce, które ściskasz. Na święta w pokoju zapalają się lampki, a świece na kominku migoczą. Zbliżenie na okno i kominek pokazuje wybraną porę roku, nie zawsze zimę.",
+  "versionCode": 55,
+  "versionName": "5.13.3",
+  "nowosci": "Pokój: przycisk blokady obrotu (kłódka obok „Pełny ekran”, w pełnym ekranie też), żeby przypadkowy obrót nie przerywał dźwięku. Blokada zwalnia się po wyjściu z pokoju. Obrót ekranu nie restartuje już apki, więc muzyka i ogień grają dalej. Okno radia w poziomie jest szersze i przewijane, więc wybierzesz utwór i głośność. Suwak głośności ognia, ogień bez przerwy co minutę, tablet w poziomie na cały ekran, lampki świąteczne i migoczące świece w pokoju.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
