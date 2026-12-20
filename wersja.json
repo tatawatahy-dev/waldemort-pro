@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "5.13",
-  "nowosci": "Hasło Waldemora: całe hasło zatwierdzisz teraz Enterem na klawiaturze albo przyciskiem Odgadnij. Poprawione pobieranie aktualizacji: gdy stoi na 0%, apka po chwili sama podpowie pobranie przez przeglądarkę. Drobne usprawnienia w środku.",
+  "versionCode": 53,
+  "versionName": "5.13.1",
+  "nowosci": "Twój pokój: zbliżenie na okno i kominek pokazuje teraz tę porę roku, którą wybierzesz, a nie zawsze zimę. Pokój powiększysz dwoma palcami, na tablecie wypełnia całą szerokość, a przycisk Pełny ekran daje kominek i radio na cały ekran (w pokoju działa też obrót poziomy). Zegar na kominku pokazuje prawdziwą godzinę, a półki z książkami otwierają Księgę Latarni. Na święta w pokoju zapalają się lampki na belce i nad oknem (przycisk w pokoju je wyłącza), a świece na kominku migoczą.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
