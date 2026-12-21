@@ -182,6 +182,19 @@
    "y": 412.0,
    "wys": 42.0,
    "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_sowa_3d1893.webp"
+  },
+  {
+   "id": "prezenty",
+   "nazwa": "Prezenty spod choinki",
+   "emoji": "🎁",
+   "opis": "Wesołych Świąt! Niech przy Twoim stole będzie ciepło, a w oknie ktoś zapali dla Ciebie latarnię. Zdrowia, spokoju i ludzi, przy których nie trzeba nic udawać. PaniLektorKA i Waldi",
+   "miejsce": "pod_choinka",
+   "miejsce_nazwa": "pod choinką",
+   "x": 455.0,
+   "y": 748.0,
+   "wys": 105.0,
+   "losowy": false,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_prezenty_5f2700.webp"
   }
  ]
 }
