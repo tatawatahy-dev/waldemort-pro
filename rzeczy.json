@@ -195,6 +195,32 @@
    "wys": 105.0,
    "losowy": false,
    "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_prezenty_5f2700.webp"
+  },
+  {
+   "id": "zaslony",
+   "nazwa": "Zielone zasłony",
+   "emoji": "🪟",
+   "opis": "Ciężkie, na zimowe wieczory. Związane sznurem, żeby było widać śnieg.",
+   "miejsce": "okno_zaslony",
+   "miejsce_nazwa": "przy oknie",
+   "x": 800.0,
+   "y": 442.0,
+   "wys": 222.0,
+   "losowy": false,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_zaslony_3c4d12.webp"
+  },
+  {
+   "id": "firanka",
+   "nazwa": "Koronkowa firanka",
+   "emoji": "🤍",
+   "opis": "Koronka po babci. Wisi nad oknem.",
+   "miejsce": "okno_firanka",
+   "miejsce_nazwa": "w oknie",
+   "x": 800.0,
+   "y": 338.0,
+   "wys": 102.0,
+   "losowy": false,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_firanka_e6087d.webp"
   }
  ]
 }
