@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "5.13.3",
-  "nowosci": "Pokój: przycisk blokady obrotu (kłódka obok „Pełny ekran”, w pełnym ekranie też), żeby przypadkowy obrót nie przerywał dźwięku. Blokada zwalnia się po wyjściu z pokoju. Obrót ekranu nie restartuje już apki, więc muzyka i ogień grają dalej. Okno radia w poziomie jest szersze i przewijane, więc wybierzesz utwór i głośność. Suwak głośności ognia, ogień bez przerwy co minutę, tablet w poziomie na cały ekran, lampki świąteczne i migoczące świece w pokoju.",
+  "versionCode": 56,
+  "versionName": "5.14",
+  "nowosci": "Duża choinka do Twojego pokoju: ze światełkami i gwiazdą, świeci też po ciemku. Można ją dostać za kod nagrody, a po wpisaniu kodu czeka w Przydasiu. Od teraz nowe rzeczy do pokoju pojawiają się same, bez aktualizowania aplikacji.",
   "url": "https://waldemort-download.tatawatahy.workers.dev/"
 }
