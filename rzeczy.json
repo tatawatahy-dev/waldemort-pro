@@ -1,0 +1,187 @@
+{
+ "rzeczy": [
+  {
+   "id": "kot_szalik",
+   "nazwa": "Kot w szaliku",
+   "emoji": "🐈",
+   "opis": "Przyszedł z live i został. Macha ogonem i patrzy w ogień.",
+   "miejsce": "kot",
+   "miejsce_nazwa": "na podłodze przed kominkiem",
+   "x": 1160.0,
+   "y": 800.0,
+   "wys": 130.0,
+   "losowy": false,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_kot_szalik_1cfbc1.webp",
+   "klatki": {
+    "n": 24,
+    "kol": 6,
+    "wiersze": 4,
+    "fps": 12,
+    "wahadlo": true
+   }
+  },
+  {
+   "id": "radio",
+   "nazwa": "Radio z piwnicy",
+   "emoji": "📻",
+   "opis": "Stare radio znalezione w piwnicy Domu. Nie łapie żadnej stacji, tylko cichy szum — przy nim dobrze się zasypia.",
+   "miejsce": "szafka_l",
+   "x": 526.0,
+   "y": 524.0,
+   "wys": 42.0,
+   "losowy": false,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_radio_03de36.webp"
+  },
+  {
+   "id": "herbata",
+   "nazwa": "Herbata z sokiem",
+   "emoji": "🍵",
+   "opis": "Malinowy sok, jak u babci.",
+   "miejsce": "szafka_l",
+   "x": 528.0,
+   "y": 524.0,
+   "wys": 38.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_herbata_06354f.webp"
+  },
+  {
+   "id": "roze",
+   "nazwa": "Bukiet róż",
+   "emoji": "🌹",
+   "opis": "Czerwone róże w wazonie. Piękne, ale jutro zwiędną.",
+   "miejsce": "szafka_p",
+   "x": 996.0,
+   "y": 526.0,
+   "wys": 80.0,
+   "wiednie": true,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_roze_13b37e.webp"
+  },
+  {
+   "id": "slonecznik",
+   "nazwa": "Słoneczniki",
+   "emoji": "🌻",
+   "opis": "Kawałek lata w pokoju, nawet zimą. Jutro zwiędną.",
+   "miejsce": "szafka_p",
+   "x": 996.0,
+   "y": 526.0,
+   "wys": 86.0,
+   "wiednie": true,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_slonecznik_253349.webp"
+  },
+  {
+   "id": "polne",
+   "nazwa": "Polne kwiaty",
+   "emoji": "💐",
+   "opis": "Zebrane przy drodze do Domu. Jutro trzeba będzie je wyrzucić.",
+   "miejsce": "szafka_p",
+   "x": 996.0,
+   "y": 526.0,
+   "wys": 80.0,
+   "wiednie": true,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_polne_da1ca6.webp"
+  },
+  {
+   "id": "lampion",
+   "nazwa": "Lampion",
+   "emoji": "🏮",
+   "opis": "Mała latarnia do Twojego pokoju.",
+   "miejsce": "podloga",
+   "x": 470.0,
+   "y": 748.0,
+   "wys": 100.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_lampion_85d26f.webp",
+   "swiatelka": [
+    0.496,
+    0.641
+   ]
+  },
+  {
+   "id": "kakao",
+   "nazwa": "Kubek kakao",
+   "emoji": "☕",
+   "opis": "Z piankami. Zawsze ciepłe, bo to pokój Waldemora.",
+   "miejsce": "szafka_l",
+   "x": 528.0,
+   "y": 524.0,
+   "wys": 31.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_kakao_229bd4.webp"
+  },
+  {
+   "id": "gitara",
+   "nazwa": "Stara gitara",
+   "emoji": "🎸",
+   "opis": "Brakuje jednej struny, ale gra.",
+   "miejsce": "podloga",
+   "miejsce_nazwa": "oparta o łóżko",
+   "x": 622.0,
+   "y": 792.0,
+   "wys": 190.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_gitara_4533d5.webp"
+  },
+  {
+   "id": "pies",
+   "nazwa": "Pluszowy pies",
+   "emoji": "🐕",
+   "opis": "Czeka na fotelu, aż wrócisz z live.",
+   "miejsce": "fotel",
+   "x": 1158.0,
+   "y": 592.0,
+   "wys": 70.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_pies_3263f7.webp"
+  },
+  {
+   "id": "kot",
+   "nazwa": "Pluszowy kot",
+   "emoji": "🐈",
+   "opis": "Śpi na fotelu i nikomu nie przeszkadza.",
+   "miejsce": "fotel",
+   "x": 1158.0,
+   "y": 592.0,
+   "wys": 44.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_kot_02a243.webp"
+  },
+  {
+   "id": "kapcie",
+   "nazwa": "Ciepłe kapcie",
+   "emoji": "🥿",
+   "opis": "Czekają przy łóżku.",
+   "miejsce": "dywan",
+   "x": 800.0,
+   "y": 832.0,
+   "wys": 44.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_kapcie_acabc0.webp"
+  },
+  {
+   "id": "klepsydra",
+   "nazwa": "Klepsydra",
+   "emoji": "⏳",
+   "opis": "Piasek leci wolniej, gdy nikt nie patrzy.",
+   "miejsce": "polka",
+   "x": 326.0,
+   "y": 412.0,
+   "wys": 44.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_klepsydra_43c463.webp"
+  },
+  {
+   "id": "globus",
+   "nazwa": "Globus",
+   "emoji": "🌍",
+   "opis": "Stary, jeszcze z krajami, których już nie ma.",
+   "miejsce": "polka",
+   "x": 322.0,
+   "y": 412.0,
+   "wys": 50.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_globus_024267.webp"
+  },
+  {
+   "id": "sowa",
+   "nazwa": "Drewniana sowa",
+   "emoji": "🦉",
+   "opis": "Pilnuje książek. Mruga, kiedy myślisz, że nie widzisz.",
+   "miejsce": "polka",
+   "x": 326.0,
+   "y": 412.0,
+   "wys": 42.0,
+   "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/rzecz_sowa_3d1893.webp"
+  }
+ ]
+}
