@@ -78,12 +78,12 @@
     "od": "2026-12-06"
   },
   "karta_tygodnia": {
-    "id": "t2026_52",
-    "nazwa": "Niewysłany List",
-    "znaczenie": "Nosisz w sobie słowa, które czekają na adresata. W te święta wystarczy jedno zdanie, żeby doszły.",
-    "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/karta_t2026_52.webp",
-    "od": "2026-12-21",
-    "do": "2026-12-27"
+    "id": "t2026_53",
+    "nazwa": "Zaparowane Lustro",
+    "znaczenie": "Nowy rok nie pyta, kim masz być. Przetrzyj szkło i zobacz, ile już w Tobie jest.",
+    "obraz": "https://raw.githubusercontent.com/tatawatahy-dev/waldemort-pro/main/karta_t2026_53.webp",
+    "od": "2026-12-28",
+    "do": "2027-01-03"
   },
   "pamiatki": [
     {
